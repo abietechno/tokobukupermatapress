@@ -1,0 +1,31 @@
+{
+  "name": "permatapress-web",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxtjs/emotion": "^1.0.2",
+    "@nuxtjs/google-fonts": "^3.2.0",
+    "@nuxtjs/html-validator": "^2.1.0",
+    "@nuxtjs/i18n": "^10.2.3",
+    "@nuxtjs/ionic": "^1.0.2",
+    "@nuxtjs/seo": "^3.4.0",
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@pinia/nuxt": "^0.11.3",
+    "@vueuse/nuxt": "^14.2.1",
+    "nuxt": "^4.3.1",
+    "nuxt-lucide-icons": "^2.0.0",
+    "vue": "^3.5.29",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "^0.5.11"
+  }
+}

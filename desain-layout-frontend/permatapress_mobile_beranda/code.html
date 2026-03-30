@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-20">
+<!-- Top Header & Search -->
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md px-4 pt-4 pb-2">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">menu_book</span>
+<h1 class="text-xl font-bold tracking-tight">PermataPress</h1>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center size-10 rounded-full bg-slate-200 dark:bg-slate-800">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-xl">shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="relative">
+<label class="flex items-center w-full h-12 bg-slate-200/50 dark:bg-slate-800/50 rounded-xl px-4 border border-transparent focus-within:border-primary/30 focus-within:bg-white dark:focus-within:bg-slate-900 transition-all">
+<span class="material-symbols-outlined text-slate-500 mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-sm font-medium" placeholder="Cari buku, penulis, atau ISBN" type="text"/>
+</label>
+</div>
+</header>
+<!-- Promotional Banner Carousel -->
+<section class="mt-2">
+<div class="flex overflow-x-auto no-scrollbar snap-x snap-mandatory px-4 gap-3">
+<div class="min-w-[85%] snap-center">
+<div class="relative h-44 rounded-2xl overflow-hidden bg-gradient-to-br from-primary to-blue-700 p-6 flex flex-col justify-end text-white shadow-lg shadow-primary/20">
+<div class="absolute top-0 right-0 p-4 opacity-20">
+<span class="material-symbols-outlined text-8xl">auto_stories</span>
+</div>
+<span class="bg-white/20 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded w-fit mb-2">Promo Merdeka</span>
+<h3 class="text-xl font-bold leading-tight">Hemat hingga 50% untuk Koleksi Klasik</h3>
+<p class="text-sm text-blue-100 mt-1">Gunakan kode: <span class="font-mono font-bold">PROMO50</span></p>
+</div>
+</div>
+<div class="min-w-[85%] snap-center">
+<div class="relative h-44 rounded-2xl overflow-hidden bg-gradient-to-br from-slate-800 to-slate-900 p-6 flex flex-col justify-end text-white shadow-lg">
+<div class="absolute top-0 right-0 p-4 opacity-20">
+<span class="material-symbols-outlined text-8xl">ink_pen</span>
+</div>
+<span class="bg-primary text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded w-fit mb-2">Eksklusif</span>
+<h3 class="text-xl font-bold leading-tight">Pre-Order: Jejak Langkah Sang Maestro</h3>
+<p class="text-sm text-slate-300 mt-1">Dapatkan tanda tangan penulis asli</p>
+</div>
+</div>
+</div>
+<div class="flex justify-center gap-1.5 mt-3">
+<div class="size-1.5 rounded-full bg-primary"></div>
+<div class="size-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="size-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+</section>
+<!-- Genre Populer -->
+<section class="mt-8">
+<div class="flex items-center justify-between px-4 mb-4">
+<h2 class="text-lg font-bold">Genre Populer</h2>
+<button class="text-primary text-sm font-semibold">Lihat Semua</button>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-3 px-4">
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="size-14 rounded-full bg-primary/10 flex items-center justify-center text-primary border border-primary/20">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<span class="text-xs font-medium">Fiksi Ilmiah</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="size-14 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 border border-orange-200 dark:border-orange-800">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<span class="text-xs font-medium">Romansa</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="size-14 rounded-full bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center text-emerald-600 border border-emerald-200 dark:border-emerald-800">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<span class="text-xs font-medium">Sejarah</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="size-14 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 border border-purple-200 dark:border-purple-800">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<span class="text-xs font-medium">Psikologi</span>
+</div>
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="size-14 rounded-full bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center text-amber-600 border border-amber-200 dark:border-amber-800">
+<span class="material-symbols-outlined">detector</span>
+</div>
+<span class="text-xs font-medium">Misteri</span>
+</div>
+</div>
+</section>
+<!-- Trending Saat Ini -->
+<section class="mt-8">
+<div class="px-4 mb-4">
+<h2 class="text-lg font-bold">Trending Saat Ini</h2>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-4 px-4">
+<!-- Book Card 1 -->
+<div class="shrink-0 w-36">
+<div class="relative aspect-[3/4] bg-slate-300 dark:bg-slate-800 rounded-lg shadow-md overflow-hidden mb-2">
+<img class="w-full h-full object-cover" data-alt="Cover buku minimalis berwarna biru dan putih" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw3N-JHmbvbXrQkHdISiopJr8GyVeSn_wGWzoF5JxRxzJcyY1QADyblU9HS8SuHEHMIvMhwx9fBlOYS-s-1DvNOfT_xDvBlF05WMJqiPgfrLE3dzbCmnw0aEJHuwucThd1cCS_TQcnZtvY2qoqcjkbepHacKWlNU-I9CacA7-LK2OZ-Ho0LiZzB2-rkfbakInMoWOUjs0iiAVHbwMQap3IoidGP_d1MHSVW0lq9a0J2O729clW8i9k6HC13vPBgdgtoVhgVIj1TYg"/>
+<div class="absolute top-2 right-2 bg-white/90 dark:bg-slate-900/90 size-8 rounded-full flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-sm text-red-500 fill-1">favorite</span>
+</div>
+</div>
+<h4 class="font-bold text-sm line-clamp-1">Filosofi Teras</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Henry Manampiring</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px] text-amber-400 fill-1">star</span>
+<span class="text-xs font-bold">4.8</span>
+</div>
+</div>
+<!-- Book Card 2 -->
+<div class="shrink-0 w-36">
+<div class="relative aspect-[3/4] bg-slate-300 dark:bg-slate-800 rounded-lg shadow-md overflow-hidden mb-2">
+<img class="w-full h-full object-cover" data-alt="Tumpukan buku klasik dengan cahaya hangat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpVIMtANjn9uogq3uZrOIRX47CcqCpuDMDgWwKO2UjI_EVYnH0g9mSM-2AG1W6N3T1WkNMgYlGiWaoWz-yEtE8JQneGNFWo7yEjip7H_ofvsqMXbfp5jP-10COmZlIy-BM3sKWkNnPI6YYJ42v6ERlWbsdj9KWFebksl4CZtfEZduVfif-Nz8IXLS2Om-tMds6FU0qBx3PqCB5Ix07hrjajoFNm1IuhypuCPMuKZnOANdr1-hYkFZ7djWK1R3AUi_JprhsY2Dc5yo"/>
+</div>
+<h4 class="font-bold text-sm line-clamp-1">Atomic Habits</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">James Clear</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px] text-amber-400 fill-1">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+</div>
+<!-- Book Card 3 -->
+<div class="shrink-0 w-36">
+<div class="relative aspect-[3/4] bg-slate-300 dark:bg-slate-800 rounded-lg shadow-md overflow-hidden mb-2">
+<img class="w-full h-full object-cover" data-alt="Buku seni terbuka dengan ilustrasi abstrak" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3mTSgrKrn2tKSg2uIb-nzhcCjXCj9u-gk9gv-70IF5W-wsD5495wdwbDRoNKGnNso5lDh09NEGODsANdeYqA1-TdUGpD5ZXmWDe5N9Sx6otwbmjjuIWVisF31U3s2pVGRataChPJFA2j-agI7DjBedaRll8XQu0Avf2JZAjATZnIUMqBMZcYXq2UGhLwEQVVv6Je247fQNHPQ-WXoTaCQ_gY8WJ-jqp0YuLkQi4qcC7P-_jgTIu7q35dIbNG2NJ8uM3AwW9bhJsE"/>
+</div>
+<h4 class="font-bold text-sm line-clamp-1">Bicara Itu Ada Seninya</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Oh Su Hyang</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px] text-amber-400 fill-1">star</span>
+<span class="text-xs font-bold">4.7</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Katalog Promo Section -->
+<section class="mt-8 px-4">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Katalog Promo</h2>
+<div class="bg-red-100 dark:bg-red-900/30 text-red-600 px-2 py-1 rounded text-[10px] font-bold uppercase">Berakhir dalam 04:22:10</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="aspect-square bg-slate-100 dark:bg-slate-900 rounded-lg mb-3 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Cover buku petualangan di pegunungan es" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSqHYyJEyC0vwAIBYE-bl4Oy8QGufGGJFJKSPjrofYp4zjKRbrZP2sMVGcHkTWNyVT-C1aFopOfKX8_LqGd7P-fNyJE6-smdoYe2R8ZtUZKBgQKZyEdddXJQ3yvv12C7fv5Yi_SK1gdBO4x0DNAHQwhO2XhbMK0-8rMo94SjmHmzLtJlFcbGPLhg4cnlrVwXAuTekWv3rMvReT9VUKxm-mKnnu5z6FG4QJKqDOj1fYcqbTOpPW4D-wj6EHA-6v56l-tTCl1bb5LV8"/>
+</div>
+<span class="text-[10px] bg-red-500 text-white px-1.5 py-0.5 rounded font-bold">-30%</span>
+<h4 class="font-bold text-sm mt-2 line-clamp-1">The Great Alone</h4>
+<p class="text-xs text-slate-500 line-through">Rp 125.000</p>
+<p class="text-sm font-bold text-primary">Rp 87.500</p>
+<button class="w-full mt-3 py-2 bg-primary/10 text-primary text-xs font-bold rounded-lg hover:bg-primary hover:text-white transition-colors">Tambah</button>
+</div>
+<div class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="aspect-square bg-slate-100 dark:bg-slate-900 rounded-lg mb-3 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Cover buku dengan pola bunga vintage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-0ENM-hG8gbOfL78HkKJWhoZusZl2lm_o1983TmpcHs7cf2tL6FBA9QP9IHz2_kh395R8WH7PEsNAMmVspqxOp9_49pnCHTtOprKowLKcnODqx5tMDFYi1GnNg5SRRXcLc5Ck4p4P0MbyU73dPY_uHckp7jiModEroJAFjT4puKrtkattQXcvRcnENLgcZa7lTEKkp_77jB7sHPQ9Yt359gB7LqB_hq9gNj7qH8Tn0zYTY-1ccHUMETKb6NjcCJa08PEtYkkRJ4A"/>
+</div>
+<span class="text-[10px] bg-red-500 text-white px-1.5 py-0.5 rounded font-bold">-20%</span>
+<h4 class="font-bold text-sm mt-2 line-clamp-1">Little Women</h4>
+<p class="text-xs text-slate-500 line-through">Rp 95.000</p>
+<p class="text-sm font-bold text-primary">Rp 76.000</p>
+<button class="w-full mt-3 py-2 bg-primary/10 text-primary text-xs font-bold rounded-lg hover:bg-primary hover:text-white transition-colors">Tambah</button>
+</div>
+</div>
+</section>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-6 py-3">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Beranda</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Katalog</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">newspaper</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Berita</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Akun</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

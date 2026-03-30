@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Laskar Pelangi - PermataPress</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Header -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-6 lg:px-40 py-3 bg-white dark:bg-slate-900">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em]">PermataPress</h2>
+</div>
+<div class="flex flex-1 justify-end gap-4 lg:gap-8">
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-slate-500 flex border-none bg-slate-100 dark:bg-slate-800 items-center justify-center pl-4 rounded-l-lg" data-icon="MagnifyingGlass">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-slate-100 dark:bg-slate-800 focus:ring-0 h-full placeholder:text-slate-500 px-4 rounded-r-lg text-base font-normal" placeholder="Search books..." value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border border-slate-200 dark:border-slate-700" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATxK_AcwyWVJ3Dn-kOGEm43Cba6oaLZ2oZosd0f2Sj4dM_e7jyWvu2qGtTdNoDCSFmiLrrOhTmokEahRCiRpE-yrhHmf4RJR5WdX6_TtRN6YbA1h2htVzpHOPgs49sQ801wx0MKekK-5D2C8OPwdBIaj_8XxHTErKere4QLt8xVXc9AxFP-a1mi5hULlkrLxk60jnVIBnI1EZinKoUJWeXhB4FhBNlj-0yUY2-Ak_i0Or1Cs6I-NF91L2dWc3qeXn6_W5n-7VXcZg");'></div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="px-6 lg:px-40 py-8 lg:py-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Book Cover Column -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div class="aspect-[3/4] w-full bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden shadow-2xl">
+<div class="w-full h-full bg-center bg-cover" data-alt="Cover of the book Laskar Pelangi by Andrea Hirata" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCnPXW3AhfrjZMGA53q_AnTC_mpxBuixx5RB_yGKf0-cTb0ftxOGSwEmJxDAibUqFqEX6Es3--xUyjf5f1qyolXlFEhIdIn8HHYSoQYJ5ilbf27ve6JwqbOQHUARJMmLL4p0Lj6wzMrzC9j9b-FFp0Wz-8PgMX0ELrla_cFt3jU-AkjDiFiLcLyIIz_fyaKDkUztlfQ-A4txtGPMDUkq2frecKLOIyXRl7WxejVfF0-KeMGzqQDAvOed9eIM35uv130_HBGb1Q-IFQ");'></div>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<div class="aspect-square rounded-lg bg-slate-200 dark:bg-slate-800 border-2 border-primary" data-alt="Front cover thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFQx1yIsILyHD_AcdXrmHHmtl5gf1reCE9gfz6nyL5XZH7XG4aQ4ZfRyjTMJMhM6S5SGcFtzJWGvg7842yReDJ6Dz6cwSv6WkEYSgowQNtyYRjsX7GYBYRb6SOfEUmlRZ2bH_T7OCc2Lynmg6Qjphj7gxi4Cb4Ct0UA_k_DwgV-gTFuEk_G1Dsk_3aVACJud4Grovdnj-T-VC9e0HInQOpJ1YPdA3FXRgmJNWRRmgQvYiz0lYZ8xL1cbOmSMUefGpR21Kav-hZnvk");'></div>
+<div class="aspect-square rounded-lg bg-slate-200 dark:bg-slate-800" data-alt="Back cover thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCDIge8ZvIDO-MdC-JjdV8dlZ1zUmp-GGljs4MYOZXg-eBx3iX9PasuqxkbxVh2lreUmvHxF3ZPUe3zlXbce11iZVLMAIGZnjD8VjGmP625QiymRd8CWjXNI5zphJMpnXNvyhv1CjqBLVZ7sX7F_mDfqlUPW6Y-EeL4AMBU3BdUyg5qHat09ygbtgx6zV4KSppTUWdKyxsnhQt7gSGmF1IPBx0pTFi-yaz09_LNj2uyt7SxQQ9pBHrQ9oTFqJnrt_fFeVnoHkHvBc0");'></div>
+<div class="aspect-square rounded-lg bg-slate-200 dark:bg-slate-800" data-alt="Spine thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCG-txSNJ5pY86p_SvdPSZfYa2HS--XMETiHZEtwdCIiksxJBm8i8bYwL2INC4Euo1qUPgV1x5c8i2d21gdJ-H2_Y902mAzAF1Ek5IzhKEyFfTHu6MU9iBvNDTPLsDM4IpKTrP_3T3E3SqohFqUT0cfNdF5UzSq4bEekMnkF7VyVT_dPsqW4SO459H8ejeBgnO_Z1W-v97mnDFegs_YegPsQyFZ8OqCPdzBUcz-AYfQ4emY7n1NWHetLlrI-ebehaohgnLgfWvK53E");'></div>
+<div class="aspect-square rounded-lg bg-slate-200 dark:bg-slate-800" data-alt="Inside page preview" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDA7x5ksddjVhR2q8Z-JP0AP8ABzEGL798mFJOIEWVQx_MQIAWhC4UcliKjKl1k1u9EJBUE2b01ZcxYKVpNa9ZFWL--PQI0YoOGSn5qmIOhLtXZReyctylZPUoU6_0M8vIY_PEFCFKlBWHZ1MbzIwlFx_3eGbxFkuzIm657Mz9um8UoGW9sm-FblLkFu-lNeX2wJj9t9yaut7JTH5zheouqmFyYCqo4rg0SW5LjzwXMTj6KT_xia85PKwIGGwHn5fzgyMVpgQdH6M4");'></div>
+</div>
+</div>
+<!-- Book Details Column -->
+<div class="lg:col-span-7 flex flex-col">
+<div class="mb-2">
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">Bestseller</span>
+</div>
+<h1 class="text-4xl lg:text-5xl font-black leading-tight text-slate-900 dark:text-white mb-2">Laskar Pelangi</h1>
+<p class="text-xl text-slate-600 dark:text-slate-400 mb-6 italic">by Andrea Hirata</p>
+<div class="flex items-center gap-4 mb-8">
+<h2 class="text-3xl font-bold text-primary">Rp 89.000</h2>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+<span class="material-symbols-outlined text-yellow-400">star_half</span>
+<span class="ml-2 text-sm font-medium text-slate-500">(1,248 Reviews)</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-4 mb-10">
+<button class="flex-1 min-w-[200px] py-4 bg-primary text-white rounded-lg font-bold text-lg hover:bg-primary/90 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">shopping_cart</span> Add to Cart
+                            </button>
+<button class="flex-1 min-w-[200px] py-4 border-2 border-primary text-primary rounded-lg font-bold text-lg hover:bg-primary/5 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">bolt</span> Buy Now
+                            </button>
+</div>
+<!-- Synopsis Section -->
+<div class="mb-10">
+<h3 class="text-xl font-bold mb-4 border-b border-slate-200 dark:border-slate-800 pb-2">Synopsis</h3>
+<p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                                Laskar Pelangi is a poignant and inspiring story about a group of ten students from the SD Muhammadiyah school in Gantong, Belitong. Born into poverty, these resilient children—led by the brilliant Lintang and the artistic Ikal—navigate the challenges of an underfunded education under the guidance of two extraordinary teachers, Muslimah and Harfan. Their journey is a testament to the power of hope, friendship, and the relentless pursuit of dreams against all odds.
+                            </p>
+</div>
+<!-- Specifications Grid -->
+<div>
+<h3 class="text-xl font-bold mb-4 border-b border-slate-200 dark:border-slate-800 pb-2">Book Specifications</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-y-4 gap-x-8">
+<div class="flex justify-between border-b border-slate-100 dark:border-slate-800 py-2">
+<span class="text-slate-500">ISBN</span>
+<span class="font-medium">978-979-1227-02-5</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 dark:border-slate-800 py-2">
+<span class="text-slate-500">Weight</span>
+<span class="font-medium">350 grams</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 dark:border-slate-800 py-2">
+<span class="text-slate-500">Dimensions</span>
+<span class="font-medium">13.5 x 20 cm</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 dark:border-slate-800 py-2">
+<span class="text-slate-500">Pages</span>
+<span class="font-medium">529 pages</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 dark:border-slate-800 py-2">
+<span class="text-slate-500">Publisher</span>
+<span class="font-medium">Bentang Pustaka</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 dark:border-slate-800 py-2">
+<span class="text-slate-500">Language</span>
+<span class="font-medium">Indonesian</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Books Section -->
+<section class="mt-24">
+<div class="flex justify-between items-center mb-8">
+<h2 class="text-2xl font-bold">Related Books</h2>
+<a class="text-primary font-semibold flex items-center gap-1" href="#">View all <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+<!-- Related Book 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden mb-3 relative">
+<div class="w-full h-full bg-center bg-cover group-hover:scale-105 transition-transform duration-300" data-alt="Sang Pemimpi book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAoZ30gie6I-T_sDRxDTViZSYC5a5BQ-xl1M0y1GPsDt5-KkxTQj45AZ5-4V_UQa6odn2D7FQKWX4zSVq0p4GJlHNWeAbtnzzGEiiCf7mVI6PvOcCZl0xEMZX8zJswwg2Pn_oiAzr87ijjMyIBxMkoxhQKubtgGvBcdfaYozO1wPpgNbSBguKm-eIBHY79R6AcDJZAyybleiR-5G0XD_7YGtbpbVHQMmBmbOOE2pZbYb9BPZpmSjrWZ9_bIK905BkNtrbdaGXhT8PE");'></div>
+</div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Sang Pemimpi</h4>
+<p class="text-sm text-slate-500 mb-1">Andrea Hirata</p>
+<p class="text-primary font-bold">Rp 75.000</p>
+</div>
+<!-- Related Book 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden mb-3 relative">
+<div class="w-full h-full bg-center bg-cover group-hover:scale-105 transition-transform duration-300" data-alt="Edensor book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBboG2X784hNXCwlFIeNcSaRMqEnZLGseTdUPz-NMbwgaYc-y5UH4zLPm_Gk6DSUCg2sn0YorZTNmhlnosblVJd_0yCQjlIXiuoh8-fVGPr_4zLbynON5WF-Twhv1biVRJMQ-gwnN8KLMZWwwFkouc1YXRD__FjIDkLtwxb--vTVI2jswVKOV1VPCh8crh-MwwJWBc9mtPFncvGfmWu6G4ypF3OXlAw_cNJqaJiIibTyIxKrnldIDwqtrKRKWq7oErP7dcTJUTYjY");'></div>
+</div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Edensor</h4>
+<p class="text-sm text-slate-500 mb-1">Andrea Hirata</p>
+<p class="text-primary font-bold">Rp 79.000</p>
+</div>
+<!-- Related Book 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden mb-3 relative">
+<div class="w-full h-full bg-center bg-cover group-hover:scale-105 transition-transform duration-300" data-alt="Maryamah Karpov book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChHVJCkUMQCuzpp1xu36QQYILzke__6NV7jgWHhGL95zEx1Qlpd8c0PqqpQ0SHtZMEGLUqWoQ3taI2IM3POeINJYly1H46VYWZLObsFr2Xrxe_G2yDhFcbvlI4gv63kvOqt3qWKGp7aawXgtE_oYgrumXCSeVITQVY6JmpEgrZJWsYGvBpPoHjKz5X11Vvx-C-H6gb-iHoK0M75NbO-2bz_sIUo3Znk5auXSSZ7gLktlWRQxBVnOD5cefo3sCIAqwOC7C12K7Tqyc");'></div>
+</div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Maryamah Karpov</h4>
+<p class="text-sm text-slate-500 mb-1">Andrea Hirata</p>
+<p class="text-primary font-bold">Rp 85.000</p>
+</div>
+<!-- Related Book 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden mb-3 relative">
+<div class="w-full h-full bg-center bg-cover group-hover:scale-105 transition-transform duration-300" data-alt="Bumi Manusia book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCG0onKfUrxM8xhF9f1QmMmBzKhGafX4xJUYV8YPNQ3luCuCAptC5EdzBB4K2VklAUA4BwhPCjeVzb5q4GKJJKQy9w3uPEi-Gc-bft9gHivirCN4doTZHGcZANceRWdogUfGd8gcLXikqBgtsUqWqw8W1LdcSuelAOiosIFWtR3kOrvaTjbd0OpDnUPwXjZAGxKak7mUky97KYXYYfh2UakQqhby7uklRKri4J2XxMrdBYNtKBv_ILHkDB45JeqUy8LC7T239YM0IU");'></div>
+</div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Bumi Manusia</h4>
+<p class="text-sm text-slate-500 mb-1">Pramoedya Ananta Toer</p>
+<p class="text-primary font-bold">Rp 120.000</p>
+</div>
+<!-- Related Book 5 -->
+<div class="group cursor-pointer hidden lg:block">
+<div class="aspect-[3/4] bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden mb-3 relative">
+<div class="w-full h-full bg-center bg-cover group-hover:scale-105 transition-transform duration-300" data-alt="Ronggeng Dukuh Paruk book cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCeWvvhvVAv403sxrR7URFIf-hY-uwdhTL-S43sV6Quk9du23bgqYiuj2uaDOoAV5bd5SlFQd3Cs9wsN5VJM3nTg7ecoSFMV3_MkXFNU9ho2ekudS1hmZLv2kDXCipZ2nnfudjktUlxsYRWd1S65VwP61wR9fV9vNKJYH4fe9a4sVP2elOEcdxinm50bcnycmDPXzJlPnnUML_jNl-RVvJkk3g64WVnnx1LWKAL6s02xCpBG7ImGXDO62cItXn9wSesuloE0R10aCM");'></div>
+</div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Ronggeng Dukuh Paruk</h4>
+<p class="text-sm text-slate-500 mb-1">Ahmad Tohari</p>
+<p class="text-primary font-bold">Rp 95.000</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 lg:px-40 py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 text-primary mb-6">
+<div class="size-5">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">PermataPress</h3>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">Your literary sanctuary for the finest Indonesian and international literature. Discover stories that inspire.</p>
+</div>
+<div>
+<h4 class="font-bold mb-4">Quick Links</h4>
+<ul class="space-y-2 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="#">New Arrivals</a></li>
+<li><a class="hover:text-primary" href="#">Bestsellers</a></li>
+<li><a class="hover:text-primary" href="#">Award Winners</a></li>
+<li><a class="hover:text-primary" href="#">Pre-orders</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Support</h4>
+<ul class="space-y-2 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="#">Contact Us</a></li>
+<li><a class="hover:text-primary" href="#">Shipping Policy</a></li>
+<li><a class="hover:text-primary" href="#">Returns &amp; Refunds</a></li>
+<li><a class="hover:text-primary" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Newsletter</h4>
+<p class="text-sm text-slate-500 mb-4">Stay updated with the latest literary news.</p>
+<div class="flex gap-2">
+<input class="flex-1 bg-slate-100 dark:bg-slate-800 border-none rounded-lg text-sm focus:ring-1 focus:ring-primary px-3" placeholder="Email address" type="email"/>
+<button class="bg-primary text-white p-2 rounded-lg">
+<span class="material-symbols-outlined text-base">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+<p>© 2024 PermataPress. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="container mx-auto px-4 lg:px-10 h-16 flex items-center justify-between gap-4">
+<div class="flex items-center gap-8 flex-1">
+<div class="flex items-center gap-2 text-primary shrink-0">
+<span class="material-symbols-outlined text-3xl font-bold">menu_book</span>
+<h1 class="text-xl font-bold tracking-tight">PermataPress</h1>
+</div>
+<div class="hidden md:flex flex-1 max-w-md relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary text-sm" placeholder="Cari judul buku, penulis, atau ISBN..." type="text"/>
+</div>
+</div>
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Catalogue</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Brands</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">News</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Events</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] text-white">2</span>
+</button>
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 container mx-auto px-4 lg:px-10 py-8">
+<!-- Promo Catalog Carousel -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Katalog Promo</h2>
+<a class="text-primary font-semibold text-sm hover:underline flex items-center gap-1" href="#">Lihat Semua <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 hide-scrollbar snap-x">
+<!-- Promo Card 1 -->
+<div class="min-w-[240px] md:min-w-[280px] snap-start group">
+<div class="relative bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="absolute top-6 left-6 z-10 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">20% OFF</div>
+<div class="aspect-[3/4] rounded-lg bg-slate-200 dark:bg-slate-700 mb-4 overflow-hidden">
+<img alt="Surabaya Riwayatmu Dulu" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Cover buku sejarah Surabaya tempo dulu" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPcuYcEKRnHZpuEurz-GXuM0Zc8_9uBWZffmcPEBjebRN6Ut_ve9G5SCRBjURUmIeQuu7CBAakWt0E84XqIhv1NYWS0eXoR23YXdFm_VPfFezeb1wi4y1qYJiy6eABTKv6hVFV4oiTCBdRE7xDivwTixUCZvSOXN99tXXcL5W-6L_HcMPddmdp2nBtxGJCdO3GfI3ISHGx8LUQJ28sVVH80NaOByBJV4WYPcDwcFnGIqC0zyLY_4Gb1RmhwFsBG4m0MSY8voqxKSI"/>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Surabaya Riwayatmu Dulu</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Dukut Imam Widodo</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-bold">Rp 68.000</span>
+<span class="text-xs text-slate-400 line-through">Rp 85.000</span>
+</div>
+</div>
+</div>
+<!-- Promo Card 2 -->
+<div class="min-w-[240px] md:min-w-[280px] snap-start group">
+<div class="relative bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="absolute top-6 left-6 z-10 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">20% OFF</div>
+<div class="aspect-[3/4] rounded-lg bg-slate-200 dark:bg-slate-700 mb-4 overflow-hidden">
+<img alt="Arsitektur Kolonial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Buku tentang arsitektur kolonial di Jawa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjHMGCLeKRNTYIM79oCURlpSwuk3ZvLtuppvWnkD3fUGv0kRgduS92laDPJ_uN8IQfhemNzr2xZvc7LQK3E2Bn5-JaVIdz0yvjxwd6GmTTGfQG5ji_FI_O9xr8NuyXbbLvkIoKJD1G_QZW3mldwJts0oxDOcPB1M9kZy-SjUAjZ0QiZKuWn_QHtpLEPObPm09y4gZZuVSMOwLdE6GTulUzQ5s1IuqjQ3Tvaqf7XB9KeexnEEoHS0XAmvVX-ktE3n5ea_oV6PRq89M"/>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Arsitektur Kolonial Jawa</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Handinoto</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-bold">Rp 85.000</span>
+<span class="text-xs text-slate-400 line-through">Rp 106.000</span>
+</div>
+</div>
+</div>
+<!-- Promo Card 3 -->
+<div class="min-w-[240px] md:min-w-[280px] snap-start group">
+<div class="relative bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="absolute top-6 left-6 z-10 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">20% OFF</div>
+<div class="aspect-[3/4] rounded-lg bg-slate-200 dark:bg-slate-700 mb-4 overflow-hidden">
+<img alt="Kuliner Jawa Timur" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Buku resep masakan tradisional Jawa Timur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdurAfP9cIo11kZMUdG9JMvtLEqIJ8V1QgYeO78Rk78Fz8snvESdReDV7pYbkbtnFvpK8ycqeveqY-apjwMihcMxYh6Y3spciQrwjvfnAaJpSCLbn_CgLpemJe83OgWIrF7K3eqgqXkXquLVLt2BJCRwD0bA3VIbjwBwB_VpBNWL02-VCq5e47DL03x3Y4BcInhYRqfXgDZRDPm6iynPa9oULWYF8LTUag467CdxhSCOMrXE9Lsz7I2GStAwYIPK0eztd27wXjsXY"/>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Kuliner Jawa Timur</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Muria S.</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-bold">Rp 55.000</span>
+<span class="text-xs text-slate-400 line-through">Rp 69.000</span>
+</div>
+</div>
+</div>
+<!-- Promo Card 4 -->
+<div class="min-w-[240px] md:min-w-[280px] snap-start group">
+<div class="relative bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 transition-all hover:shadow-md">
+<div class="absolute top-6 left-6 z-10 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">20% OFF</div>
+<div class="aspect-[3/4] rounded-lg bg-slate-200 dark:bg-slate-700 mb-4 overflow-hidden">
+<img alt="Tanjung Perak" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Buku tentang pelabuhan Tanjung Perak Surabaya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1mZ8GHq6CV_HJRO04ije0s_gom7DOkoPsNZCTOZ6rlOiwGIUaIf-7OwM6Fxsas3xTOwEOoLCkYgARRw0badCNhTt0oSlgXxUsqIAjcD8TTnIkCRKCCm82J7Qi8c4lyWyxG0ah-wQiFTNq1-zkPaG43XrpvdYNQVpiP-ZL1xDFu8kXFuSb9OBGZiC91sl9Sv9WUIEfepU_Dzi-papwA9USCi_uHq8ne18NPrZj7kPi_5yciHAVZRqpxH9YKjAJxEg_8hqlhTAlF2s"/>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Tanjung Perak: Gerbang Jawa</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Tim Riset Permata</p>
+<div class="flex items-baseline gap-2">
+<span class="text-primary font-bold">Rp 90.000</span>
+<span class="text-xs text-slate-400 line-through">Rp 112.500</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Saat Ini -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Trending Saat Ini</h2>
+<a class="text-primary font-semibold text-sm hover:underline" href="#">Lihat Semua</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<!-- Trending Card 1 -->
+<div class="group flex flex-col gap-3">
+<div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden relative shadow-sm hover:shadow-md transition-shadow">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Buku novel best seller Laskar Pelangi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy_2Hry2ARbdiRmtUPKLs5sbrrf88cG5XTZVnLrL1UyC07F2vC-2AUT6Hiz5lVophpsBe9aj43pwbw2fJvMZ19yLGS8YbmCv4a0YtcULcSbC7cBiNgQFAA7Ah88mQ40M_nvbCQETd9XNlk393icpyUltDzvzbhVMZ2TzltGdHAxeepQOGjg-UfX6NLpL1sNOKZG6i9JkADHQM5hK7cOjBqqoTykP7E56fWeH3mpeR2mV7MuuXtTKIQLmO_MQiClKyTLzp6NdC5cf4"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Laskar Pelangi</h4>
+<p class="text-sm text-slate-500">Andrea Hirata</p>
+<p class="text-primary font-bold mt-1">Rp 99.000</p>
+</div>
+</div>
+<!-- Trending Card 2 -->
+<div class="group flex flex-col gap-3">
+<div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden relative shadow-sm hover:shadow-md transition-shadow">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Novel sastra Bumi Manusia Pramoedya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRPqFLJC7aVv_GmfRFjxwLn0BTqL5r8KNpwyiLUlK8bptvzjj7AMtamGns-swPOmxVxrD_Dcb1Jy3ms_CJbuYL4zzquLgak0VQ7Qy9-D7K4qobn7PiQJJ7DKZV8rGemOi1T3OTNU595QoVw52i25z5nS9zwaF6-W4E3AJy9EzktC_h8k0M72jS6mow8gB8Zqwpy1L9qb5Qr5XRTu11IHEUF-BywU9p-rI2YIehGv1FUqL6mxyTlhyrjP7MSWoMHTy3swTkrlcGs_I"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Bumi Manusia</h4>
+<p class="text-sm text-slate-500">Pramoedya Ananta Toer</p>
+<p class="text-primary font-bold mt-1">Rp 125.000</p>
+</div>
+</div>
+<!-- Trending Card 3 -->
+<div class="group flex flex-col gap-3">
+<div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden relative shadow-sm hover:shadow-md transition-shadow">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Buku motivasi Filosofi Teras" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7MKZw8eUoVh4_k8BKtSWbNqOh0oQ_cZkt1pX1m7ScPalASFbNYj11NiY-AaXKdRTbXso2Q38umtQ2ad0thcdgkmiIreHmxc2gT1fDnF6_0FVyXegDBoTdnlcQ_n_MPxigRAhpF055qmmhSnE48NJ5GSpBXdcvq4K5VeiR0Zh6mff5eyJI0XdgJ_yABFARjf_JTJqNcJjSrDi7xlUtbIkQgyBVgmMysTvnEWveqgOUbRJ-YyxhZri_I7zRaNPmPXeVlXsfC57Oz5k"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Filosofi Teras</h4>
+<p class="text-sm text-slate-500">Henry Manampiring</p>
+<p class="text-primary font-bold mt-1">Rp 88.000</p>
+</div>
+</div>
+<!-- Trending Card 4 -->
+<div class="group flex flex-col gap-3">
+<div class="aspect-[3/4] bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden relative shadow-sm hover:shadow-md transition-shadow">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Buku sastra Cantik Itu Luka" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWNX0QHWOzrqUjp90Z8VZQqC37hdp09EAPi4ltwcq_bRSGEBLZqfxqNwonVtkath2o49RDgqhteRw4kV796sdWK_QqnpB4K5R3vh9u4pL86TPSTidM0KXJX4404FRw3QFrW8f9Bx_nB-CJbb_WX6_8uea9TlQtlynNNewjCW7fdFsT71_-8qKKHl521IIX03D7rkF9Uv_mknse1jnmINQ0Jqq4l0f1828dnmhePNiiUu5H6WprH8FqKB89KG_FoW5wY4LIPFS5hqg"/>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 line-clamp-1">Cantik Itu Luka</h4>
+<p class="text-sm text-slate-500">Eka Kurniawan</p>
+<p class="text-primary font-bold mt-1">Rp 110.000</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Rekomendasi -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Rekomendasi</h2>
+<a class="text-primary font-semibold text-sm hover:underline" href="#">Lihat Semua</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Recommendation Card 1 -->
+<div class="flex bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 gap-4">
+<div class="w-24 shrink-0 aspect-[3/4] bg-slate-200 dark:bg-slate-700 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Buku tentang pengembangan diri" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBe6yp5lfCj_6G69FdQKRIut8bEs8GaCfSe1suA53S_-ivg-jOVEkWRDNHysWGzK0LR9sTfPtmmgSDcXTHTxzwdwjQcE7rofi9dWHhWYZkHjHYQgT2KmUL3bHPCZsHWPNg3_BjL828Er7lA0kF6Uk22h6luA0U57JSSmQxIIG3y1NgMuDQkzNEa0l8GohJvWaCpAuN3tzOVyOlwo15ml054JHghRkVFuuiwGUe1N_ytc-VLD3JIbCqcwrfXcxM6glNyeThZMVPAzw"/>
+</div>
+<div class="flex flex-col justify-center">
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Atomic Habits</h4>
+<p class="text-xs text-slate-500">James Clear</p>
+<p class="text-primary font-bold mt-2">Rp 145.000</p>
+<button class="mt-3 text-xs font-bold text-primary bg-primary/10 px-3 py-1.5 rounded-lg w-fit hover:bg-primary/20 transition-colors">Add to Cart</button>
+</div>
+</div>
+<!-- Recommendation Card 2 -->
+<div class="flex bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 gap-4">
+<div class="w-24 shrink-0 aspect-[3/4] bg-slate-200 dark:bg-slate-700 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Buku seni dan desain kontemporer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgltNf3hN2Ofe6b-y8aru5UFarmy3GTzvaSgc7hybjBy6ZjBC9xuIHZHNoS1eM2KYZ9R9y0T-2c0qkzxYbMLc_BwcrLhwV-7F7qgIvycaJHMr-onMNxTU3a5ulhdE4TvfUQAUDhZgmPhfF383vCpomr019V_L6ibtPxP39z7SK1SO6Zs5JNWGN62x3LudkU9tEH8hbYndM2e_XOh-0JR7IeMzV3D9CHAhQwuwxTN2oxtidJVm4zWsmKmPqwAaNhc6EqbfoCvE-uZA"/>
+</div>
+<div class="flex flex-col justify-center">
+<h4 class="font-bold text-slate-900 dark:text-slate-100">The Psychology of Money</h4>
+<p class="text-xs text-slate-500">Morgan Housel</p>
+<p class="text-primary font-bold mt-2">Rp 120.000</p>
+<button class="mt-3 text-xs font-bold text-primary bg-primary/10 px-3 py-1.5 rounded-lg w-fit hover:bg-primary/20 transition-colors">Add to Cart</button>
+</div>
+</div>
+<!-- Recommendation Card 3 -->
+<div class="flex bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 gap-4">
+<div class="w-24 shrink-0 aspect-[3/4] bg-slate-200 dark:bg-slate-700 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Buku inspirasi bisnis" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2QU6IoCW-AN7QJpJsIafU6Lrs4pBh5GUsJl-UnXRsljEsJ6CEcCMuoBJ0CaBL4ROM58o99WXfT1Ie_iUgXESFUtWKp94oO1ucIqI2nx5q4G4iIY_PsQq54LzfDWrPzzUa_fZP-ee5U40-W8XRb7XdxPI-MpvT4LyPreYLLqUv4raVZ56nWlds-rGH8OUibBPOpFk3DozfhEVrnlSBCizhk-IsOfYes2u4a7QyaRtSTEhg17cYVjtmI2Lq2BxE2okw2onJ63hMn8w"/>
+</div>
+<div class="flex flex-col justify-center">
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Start with Why</h4>
+<p class="text-xs text-slate-500">Simon Sinek</p>
+<p class="text-primary font-bold mt-2">Rp 115.000</p>
+<button class="mt-3 text-xs font-bold text-primary bg-primary/10 px-3 py-1.5 rounded-lg w-fit hover:bg-primary/20 transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-primary rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-blue-800 opacity-50"></div>
+<div class="relative z-10">
+<h2 class="text-3xl font-bold mb-4">Ingin Menjadi Penulis Kami?</h2>
+<p class="text-blue-100 mb-8 max-w-2xl mx-auto">PermataPress selalu membuka kesempatan bagi penulis-penulis berbakat di Surabaya dan seluruh Indonesia untuk menerbitkan karya terbaik mereka.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<span class="font-medium">Hubungi kami:</span>
+<a class="bg-white text-primary px-8 py-3 rounded-xl font-bold hover:bg-blue-50 transition-colors" href="mailto:contact@permatapress.id">Contact Us</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-12">
+<div class="container mx-auto px-4 lg:px-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl font-bold">menu_book</span>
+<h1 class="text-xl font-bold tracking-tight">PermataPress</h1>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400">Penerbit buku berkualitas berbasis di Surabaya, menginspirasi melalui literasi sejak 2010.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-4">Quick Links</h4>
+<ul class="flex flex-col gap-3 text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Catalogue</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Brands</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">News</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Support</h4>
+<ul class="flex flex-col gap-3 text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms &amp; Condition</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Sitemap</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Office</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            Jl. Tunjungan No. 102<br/>
+                            Genteng, Surabaya<br/>
+                            Jawa Timur, 60275<br/>
+                            Indonesia
+                        </p>
+</div>
+</div>
+<div class="border-t border-slate-100 dark:border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-slate-400">© 2026 PermataPress. All rights reserved.</p>
+<p class="text-sm text-slate-400 flex items-center gap-1">Made with <span class="material-symbols-outlined text-red-500 text-sm">favorite</span> in Surabaya</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

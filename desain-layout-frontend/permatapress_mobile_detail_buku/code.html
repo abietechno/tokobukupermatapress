@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detail Buku - Laskar Pelangi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-3 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</button>
+<h2 class="text-base font-bold tracking-tight">Detail Buku</h2>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">share</span>
+</button>
+</nav>
+<main class="pb-32">
+<!-- Book Cover Section -->
+<div class="flex flex-col items-center pt-6 pb-8 px-6 bg-gradient-to-b from-primary/5 to-transparent">
+<div class="w-56 aspect-[2/3] rounded-xl shadow-2xl overflow-hidden border border-slate-200 dark:border-slate-700">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Cover buku Laskar Pelangi karya Andrea Hirata" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS4i0aiJ14etaOC_5lgqeTb2Vh9iQuZQqWAJDxyruDvKrWqbgXFdH3QWA0CD7w2V_WOme_H7L-1eZ4g72CzZhGJKJVspum6NOEWd8oWS6dMLlQwasDsADcnOkjjMEq-KdR43SRGPPhwDu2TL2sr4hAYKeySkT3-skco8aRk_gnBK8v9UNVnCPCFcgRXWQ7_UMjck5X4-yOJ98WK7yXb4DpQdPdZqihN-LDbZcGCWBvRkbP3XncRJ3LFgt8MGLx0kpNbZpd1W6o604');"></div>
+</div>
+<div class="mt-8 text-center">
+<h1 class="text-2xl font-bold leading-tight px-4">Laskar Pelangi</h1>
+<p class="text-primary font-medium mt-1">Andrea Hirata</p>
+<div class="flex items-center justify-center gap-1 mt-3">
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-400 fill-1 text-sm">star_half</span>
+<span class="text-xs text-slate-500 ml-1">(4.8/5.0)</span>
+</div>
+<h3 class="text-xl font-bold mt-4 text-slate-900 dark:text-slate-100">Rp 89.000</h3>
+</div>
+</div>
+<!-- Synopsis Section -->
+<section class="px-6 py-4">
+<h4 class="text-lg font-bold mb-3">Sinopsis</h4>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed text-sm">
+                Laskar Pelangi adalah novel pertama karya Andrea Hirata. Buku ini menceritakan tentang kehidupan 10 anak dari keluarga miskin yang bersekolah di sebuah sekolah Muhammadiyah di Belitung yang penuh dengan keterbatasan. Namun, keterbatasan tersebut tidak menyurutkan semangat mereka untuk terus belajar dan meraih mimpi.
+            </p>
+<button class="mt-2 text-primary font-bold text-sm">Baca Selengkapnya</button>
+</section>
+<!-- Specifications Section -->
+<section class="px-6 py-6 border-t border-slate-200 dark:border-slate-800 mt-4">
+<h4 class="text-lg font-bold mb-4">Spesifikasi Buku</h4>
+<div class="grid grid-cols-2 gap-y-4">
+<div>
+<p class="text-xs text-slate-500 uppercase font-semibold">Jumlah Halaman</p>
+<p class="text-sm font-medium">529 Halaman</p>
+</div>
+<div>
+<p class="text-xs text-slate-500 uppercase font-semibold">Penerbit</p>
+<p class="text-sm font-medium">Bentang Pustaka</p>
+</div>
+<div>
+<p class="text-xs text-slate-500 uppercase font-semibold">Tanggal Terbit</p>
+<p class="text-sm font-medium">2005</p>
+</div>
+<div>
+<p class="text-xs text-slate-500 uppercase font-semibold">ISBN</p>
+<p class="text-sm font-medium">979-3062-79-7</p>
+</div>
+<div>
+<p class="text-xs text-slate-500 uppercase font-semibold">Bahasa</p>
+<p class="text-sm font-medium">Indonesia</p>
+</div>
+</div>
+</section>
+<!-- Related Books Horizontal List -->
+<section class="py-6 border-t border-slate-200 dark:border-slate-800 mt-4">
+<div class="px-6 flex justify-between items-center mb-4">
+<h4 class="text-lg font-bold">Buku Terkait</h4>
+<button class="text-primary text-sm font-bold">Lihat Semua</button>
+</div>
+<div class="flex overflow-x-auto gap-4 px-6 pb-2 no-scrollbar">
+<!-- Book 1 -->
+<div class="flex-none w-32">
+<div class="aspect-[2/3] rounded-lg bg-slate-200 dark:bg-slate-800 overflow-hidden mb-2">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Cover buku Sang Pemimpi" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD5GnFsz-klBfUQxO9r-4ISlrER_qOVM1qq-oe8_s9LL7FC5hD443WRnI-FZ0X0RgqRle02xY5CBm2qMATiG6yegO74ftmL-gmgSec4FGuL6OtgCxp-Vvm2NfbWZVS7ryHdrLboeCeje-vO842T8x69bdpZtYyHxCW8F2NmBIBmPf2L_s_2ElKKXNJohx7BsEtnIdCtEsoidtXRIib2bfPIU99Ihr-O3leDrRDg67zE1OuI0nwBx_1qK8G0v8p-ZJc2e-laYLZdgRc');"></div>
+</div>
+<p class="text-xs font-bold truncate">Sang Pemimpi</p>
+<p class="text-[10px] text-slate-500">Andrea Hirata</p>
+<p class="text-xs font-bold text-primary mt-1">Rp 75.000</p>
+</div>
+<!-- Book 2 -->
+<div class="flex-none w-32">
+<div class="aspect-[2/3] rounded-lg bg-slate-200 dark:bg-slate-800 overflow-hidden mb-2">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Cover buku Edensor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqqvgSYZ2UtxxJWwxRWXYMbmCaCvRJlbO0bVDuL9dMjcptRct3kD76Yttc7MPvmrG0j8nhytfqAQN-TYCMLRL9ftXr2F_koXAfEXQ3RzmucnZqYHUVU9dLh_ODQu8QRQo8rTFWwEOdT51xdyTUEHHow0OMRYVHL5ut71G4veef5j6oJL5V-NePXW-_nvSXUyRrnYxJgj6u73hNwH6Jw4EQGu8oLiOvHxFdvSXB3i-AJcwCBx9uF2ilr7fTqc4xpE1g4a-ygE6zEYw');"></div>
+</div>
+<p class="text-xs font-bold truncate">Edensor</p>
+<p class="text-[10px] text-slate-500">Andrea Hirata</p>
+<p class="text-xs font-bold text-primary mt-1">Rp 79.000</p>
+</div>
+<!-- Book 3 -->
+<div class="flex-none w-32">
+<div class="aspect-[2/3] rounded-lg bg-slate-200 dark:bg-slate-800 overflow-hidden mb-2">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Cover buku Maryamah Karpov" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD6jQFQyRTWrXEnH_BaFWOMv7d5kFJXBjMidfs5JarhFDIz8X9zlwW37z9uvYB5zz60WSTafoKfzwBftpT1UU0JXjMv9SylWyKZvSlTYktTzi3R-PBEejfHKfpYKDy6NT-_u8k7BMw8wtG7iSEet137GoVHV_GcRFFy2ErdebrwFiwdXziVWRNsXKo8N7tOWjfbVWTHL4eP4mmLOckff7Lvj9CEHxDf9aV6n8lIGlt7sA4KPlDo_ke5D1mQ1kyUMd3pRNDJFTjszP0');"></div>
+</div>
+<p class="text-xs font-bold truncate">Maryamah Karpov</p>
+<p class="text-[10px] text-slate-500">Andrea Hirata</p>
+<p class="text-xs font-bold text-primary mt-1">Rp 82.000</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Buttons -->
+<div class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark p-4 border-t border-slate-200 dark:border-slate-800 flex gap-3 z-50">
+<button class="flex-1 flex items-center justify-center gap-2 h-14 rounded-xl border-2 border-primary text-primary font-bold hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+            Keranjang
+        </button>
+<button class="flex-[1.5] flex items-center justify-center h-14 rounded-xl bg-primary text-white font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-colors">
+            Beli Sekarang
+        </button>
+</div>
+</body></html>

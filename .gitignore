@@ -1,0 +1,36 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# WordPress - exclude everything, only keep config & mu-plugins
+wp-backend/*
+!wp-backend/wp-config.php
+!wp-backend/wp-config-sample.php
+!wp-backend/.htaccess
+!wp-backend/wp-content/
+wp-backend/wp-content/*
+!wp-backend/wp-content/mu-plugins/
+!wp-backend/wp-content/themes/
+wp-backend/wp-content/themes/*
+!wp-backend/wp-content/themes/flavor/

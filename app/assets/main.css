@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold tracking-tight;
+  }
+
+  code, pre {
+    @apply font-mono;
+  }
+}
+
+@layer components {
+  .btn-brutal {
+    @apply px-5 py-2.5 font-heading font-bold border-2 border-border-brutal dark:border-slate-600 shadow-brutal
+           transition-all duration-150 active:shadow-brutal-active active:translate-x-[3px] active:translate-y-[3px]
+           hover:shadow-brutal-hover hover:-translate-x-[1px] hover:-translate-y-[1px];
+  }
+
+  .btn-brutal-primary {
+    @apply btn-brutal bg-primary text-white border-border-brutal hover:bg-blue-700;
+  }
+
+  .btn-brutal-outline {
+    @apply btn-brutal bg-white dark:bg-surface-dark text-slate-900 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800;
+  }
+
+  .card-brutal {
+    @apply bg-white dark:bg-surface-dark border-2 border-border-brutal dark:border-slate-700 shadow-brutal;
+  }
+
+  .input-brutal {
+    @apply w-full px-4 py-2.5 bg-white dark:bg-surface-dark border-2 border-border-brutal dark:border-slate-600
+           font-body text-sm focus:ring-2 focus:ring-primary focus:border-primary focus:outline-none
+           shadow-brutal-sm;
+  }
+
+  .badge-brutal {
+    @apply inline-block px-3 py-1 text-xs font-heading font-bold uppercase border-2 border-border-brutal dark:border-slate-600 shadow-brutal-sm;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar::-webkit-scrollbar,
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hide-scrollbar,
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
