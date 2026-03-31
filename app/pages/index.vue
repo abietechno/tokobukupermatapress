@@ -182,7 +182,7 @@ interface Category {
 }
 
 const bookStore = useBookStore()
-const wpApiBase = 'http://localhost/permatapress/wp-backend/index.php'
+const { public: { wpApiBase } } = useRuntimeConfig()
 
 // Default features (fallback)
 const defaultFeatures = [

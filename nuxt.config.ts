@@ -5,6 +5,12 @@ export default defineNuxtConfig({
 
   css: ['~/assets/main.css'],
 
+  runtimeConfig: {
+    public: {
+      wpApiBase: process.env.NUXT_PUBLIC_WP_API_BASE || 'http://localhost/permatapress/wp-backend/index.php'
+    }
+  },
+
   modules: [
     '@nuxtjs/html-validator',
     ['@nuxtjs/google-fonts', {

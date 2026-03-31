@@ -145,7 +145,7 @@ const perPage = 12
 const selectedCategory = ref((route.query.category as string) || '')
 const categories = ref<Category[]>([])
 
-const wpApiBase = 'http://localhost/permatapress/wp-backend/index.php'
+const { public: { wpApiBase } } = useRuntimeConfig()
 
 // Fetch categories
 const fetchCategories = async () => {

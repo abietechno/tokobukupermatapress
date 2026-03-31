@@ -38,7 +38,8 @@ export const useBookStore = defineStore('book', () => {
     const currentPage = ref(1)
     const totalProducts = ref(0)
 
-    const wpApiBase = 'http://localhost/permatapress/wp-backend/index.php'
+    const config = useRuntimeConfig()
+    const wpApiBase = config.public.wpApiBase as string
 
     const fetchBooks = async (query = '') => {
         isLoading.value = true

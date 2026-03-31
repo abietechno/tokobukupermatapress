@@ -135,7 +135,7 @@ import { useCartStore } from '~/stores/useCartStore'
 
 const route = useRoute()
 const slug = route.params.slug as string
-const wpApiBase = 'http://localhost/permatapress/wp-backend/index.php'
+const { public: { wpApiBase } } = useRuntimeConfig()
 const cartStore = useCartStore()
 
 // SSR friendly fetch

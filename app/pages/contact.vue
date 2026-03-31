@@ -191,7 +191,7 @@ interface ContactInfo {
   hours: string
 }
 
-const wpApiBase = 'http://localhost/permatapress/wp-backend/index.php'
+const { public: { wpApiBase } } = useRuntimeConfig()
 
 // Fetch contact settings from WP REST API
 const { data, pending: isLoading } = await useAsyncData<ContactInfo>(

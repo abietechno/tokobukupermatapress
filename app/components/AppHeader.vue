@@ -182,7 +182,7 @@ const mobileMenuOpen = ref(false)
 const openSubmenu = ref<number | null>(null)
 const navPages = ref<NavPage[]>([])
 
-const wpApiBase = 'http://localhost/permatapress/wp-backend/index.php'
+const { public: { wpApiBase } } = useRuntimeConfig()
 
 // Fetch nav pages from WP
 const fetchNavPages = async () => {
